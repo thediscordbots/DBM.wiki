@@ -48,7 +48,7 @@
 
 
 # The Support Team
-## Ever visited the DBM SUpport Site? These are the people who will reply to your tickets.
+## Ever visited the DBM Support Site? These are the people who will reply to your tickets.
 ### Knox - Support Team, Guild Manager
 ### `Hi there! My name is Knox and I am apart of the Support Staff Team, spending most of my time answering support requests on the discord and website. I make requested commands, currently studying general programming.`
 ***
