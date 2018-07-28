@@ -2,15 +2,15 @@
 ## These are the people that run and make things for the DBM Network.
 ### Lasse - DBM Network Manager, Guild Manager, Moderator, Mod Developer
 ### `Hey! I created this interesting Network and hope that everyone has a wonderful time on our servers.`
-[Lasse's Personal Site](https://lasseniermann.de) | [Email Lasse](mailto:lasse@dbm-network.com) | [Lasse's YouTube](youtube.com/channel/UCt1MWR4qTHzEpC6JlcN9r8Q)
+[Lasse's Personal Site](https://lasseniermann.de) | [Email Lasse](mailto:lasse@dbm-network.com) | [Lasse's YouTube](https://youtube.com/channel/UCt1MWR4qTHzEpC6JlcN9r8Q)
 ***
 ### ETR_Adam - DBM Network Manager, Guild Manager, Moderator, Social Media Team
 ### `Im an English student and a Network Managers for DBM. Im always around if theirs any issues.`
-[Adam's Website](adam-vin.net) | [Email Adam](mailto:adam@dbm-network.com)
+[Adam's Website](https://adam-vin.net) | [Email Adam](mailto:adam@dbm-network.com)
 ***
 ### Renard - DBM Network Manager, Social Media Manager, Social Media Team, Moderator
 ### `Hewwo. I am Renard also known as iAmaury. I am one of the Network Manager. I like furry and hugs. Cya`
-[Renard's Twitter](twitter.com/iAmaury_)
+[Renard's Twitter](https://twitter.com/iAmaury_)
 ***
 ### Xignotic - Team Leader, Support Manager, Guild Manager, Supporter, Moderator
 ### `Hello I'm Xignotic, I'm a Manager for the support team of DBM and I am Guild Manager of DBM Raw-Data`
@@ -18,7 +18,7 @@
 ***
 ### GeneralWrex (aka CmdData) - Team Leader, Raw Data Server Lead Developer, Supporter, Mod Developer
 ### `Mod creator and Moderator for the DBM Network. I also develop the DBM Raw Data Sharing Website.`
-[Cmd's Discord Bot](gruppe6bot.com) | [Cmd's Twitter](twitter.com/realCmdData) | [Cmd's YouTube](youtube.com/channel/UCV-t5TUI5WbkJdI22CoT8Jg)
+[Cmd's Discord Bot](https://gruppe6bot.com) | [Cmd's Twitter](https://twitter.com/realCmdData) | [Cmd's YouTube](https://youtube.com/channel/UCV-t5TUI5WbkJdI22CoT8Jg)
 ***
 ### Snapmatics - Team Leader, Social Media Manager
 ### `My name is Haris Augenikos and I am working as a Developer and Designer.`
@@ -57,7 +57,7 @@
 ***
 ### GamingFlaming - Support Team
 ### `Hello, I'm Caleb. I am from the United States. I study AI and programming, and create fun minigames in dbm. I provide support for dbm and I'm an expert.`
-[Caleb's Blog](gamingflamingblogs.ml) | [Caleb's Twitter](twitter.com/GamingFlamin) | [Caleb's YouTube](youtube.com/channel/UCVL7MHL7LEApJEwf3Nuh2PA)
+[Caleb's Blog](https://gamingflamingblogs.ml) | [Caleb's Twitter](https://twitter.com/GamingFlamin) | [Caleb's YouTube](https://youtube.com/channel/UCVL7MHL7LEApJEwf3Nuh2PA)
 ***
 ### Paws - Support Team
 ### `Small bird that sits at her computer all day.`
@@ -72,7 +72,7 @@
 ***
 ### EliteArtz iksdee
 ### `Hello I'm EliteArtz, 14 Y/O and I develop Mods for DBM. Besides my free time I code Websites J4F or Intro's.`
-[Elite's Website](eliteartz.de)
+[Elite's Website](https://eliteartz.de)
 ***
 ### Danno
 ### `I work with code as a lovely Canadian.`
