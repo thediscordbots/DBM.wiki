@@ -75,3 +75,12 @@ We do not knowingly collect personally identifiable information from anyone unde
 The data stored within Discord abide by Discord’s TOS. You have the right to request your data and have it deleted although if you would like to continue to stay and use our Discord server it’s required that we store your warning points given on the server for security and to ensure protection across the Network. For data stored by our bot on Discord do !mydata and check your DMs. Message a Network Manager if you wish to edit or delete your data.
 
 All Network servers are linked which means if you are banned on one you are banned from all services we provide within the Network.
+
+### CONTACT US
+If you have any questions about this Privacy Policy, please contact us:
+
+Lasse Niermann: [lasse@dbm-network.com](mailto:lasse@dbm-network.com)
+
+Adam Vin: [adam@dbm-network.com](mailto:adam@dbm-network.com)
+
+https://dbm-network.com's Hosting Provider: [contact@foundationhosting.co.uk](mailto:contact@foundationhosting.co.uk)
