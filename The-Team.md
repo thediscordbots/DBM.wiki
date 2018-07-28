@@ -36,7 +36,7 @@
 ***
 ### Tresmos - Moderator
 ### `Part of the Official Moderator Team.`
-[Tresmos' Website](https://tresmos.xyz) [Tresmos' Fortnite API](https://fortnite-api.tresmos.xyz)
+[Tresmos' Website](https://tresmos.xyz) | [Tresmos' Fortnite API](https://fortnite-api.tresmos.xyz)
 ***
 ### Goldenclaw112 - Moderator
 ### `Some random person who's moderating for the DBM Network.`
