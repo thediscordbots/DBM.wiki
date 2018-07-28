@@ -83,4 +83,4 @@ Lasse Niermann: [lasse@dbm-network.com](mailto:lasse@dbm-network.com)
 
 Adam Vin: [adam@dbm-network.com](mailto:adam@dbm-network.com)
 
-https://dbm-network.com's Hosting Provider: [contact@foundationhosting.co.uk](mailto:contact@foundationhosting.co.uk)
+[https://dbm-network.com's](https://dbm-network.com) Hosting Provider: [contact@foundationhosting.co.uk](mailto:contact@foundationhosting.co.uk)
