@@ -2,7 +2,7 @@
 ## These are the people that run and make things for the DBM Network.
 ### Lasse - DBM Network Manager, Guild Manager, Moderator, Mod Developer
 ### `Hey! I created this interesting Network and hope that everyone has a wonderful time on our servers.`
-[Lasse's Personal Site](lasseniermann.de) | [Email Lasse](mailto:lasse@dbm-network.com) | [Lasse's YouTube](youtube.com/channel/UCt1MWR4qTHzEpC6JlcN9r8Q)
+[Lasse's Personal Site](https://lasseniermann.de) | [Email Lasse](mailto:lasse@dbm-network.com) | [Lasse's YouTube](youtube.com/channel/UCt1MWR4qTHzEpC6JlcN9r8Q)
 ***
 ### ETR_Adam - DBM Network Manager, Guild Manager, Moderator, Social Media Team
 ### `Im an English student and a Network Managers for DBM. Im always around if theirs any issues.`
