@@ -1,5 +1,5 @@
 ### [DBM Official Guild](https://discord.gg/DMDvzSe)
-### [DBM Hub](https://discord.gg/c7Y6nkP)
-### [DBM Raw Data](https://discord.gg/RyNZ8xB)
-### [DBM Mods](https://discord.gg/z5bmGf9)
-### [DBM Store](https://discord.gg/wsdSUh)
+### [DBM Hub](https://discord.gg/c7Y6nkP) - Discord Bot Maker Hub is our new main server for all community based things. You will be able to see team updates, open recruitments and bot updates. We even opened some mostly requested channels like #off-topic or #memes for users who wants to be part of the community and not only the support servers. You can also chat in your own language in language-specific channels to get support in your own language.
+### [DBM Raw Data](https://discord.gg/RyNZ8xB) - Discord Bot Maker Raw Data is one of the main DBM Network servers with over 800 users. In this server, the community can get support with DBM in general and also with making and using commands. You can also request, post and use raw data, shared in the many different categories. You never know, if you're nice and submit some raw data to the public, you could get a special blue role!
+### [DBM Mods](https://discord.gg/z5bmGf9) - Discord Bot Maker Mods was the very first secondary guild and the first as part of the DBM Network. In this server, you can find all the DBM mods, standard edition and also beta edition, as well as providing support for mods and mod development. Can you create mods using JavaScript and HTML? Get in touch, we are always looking for new mod developers to join our ever-growing team!
+### [DBM Store](https://discord.gg/wsdSUh) - Discord Bot Maker Store. Need to buy something like bot hosting or are you looking for a new bot logo? In this brand new server you can both buy and sell hundreds of different products form the many categories. All you need to do is prove that you are a legitimate seller and you can post up to 3 products a month!
