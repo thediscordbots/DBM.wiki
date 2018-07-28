@@ -1,1 +1,1 @@
-Discord Bot Maker is a piece of software. It provides its users the freedom of creating a Discord bot from scratch or with a pre-made template. You can buy it from Steam [here](https://store.steampowered.com/app/682130/Discord_Bot_Maker/).
+Discord Bot Maker is a piece of software. It provides its users the freedom of creating a Discord Bot from scratch or with a pre-made template. You can buy it from Steam [here](https://store.steampowered.com/app/682130/Discord_Bot_Maker/).
