@@ -8,3 +8,5 @@
 ***
 ### Create Raw Data to be posted in the Discord Server:
 [DBM](https://dbm-mods.xyz/raw) | [Ghostbin](https://ghostbin.com) | [Paste](https://paste.ee) | [Hastebin](https://hastebin.com) | [Wastebin](https://wastebin.party) | [PasteThis](https://pastethis.in) | [Pastebin](https://pastebin.com) | [PasteTool](https://pastetool.com) | [Hey! Paste it](https://heypasteit.com)
+***
+Buy it on Steam [here](https://store.steampowered.com/app/682130/Discord_Bot_Maker)
